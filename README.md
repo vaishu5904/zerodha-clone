@@ -71,7 +71,9 @@ The production-ready files are generated in `dist/`.
 
 ## Deployment
 
-To publish the app, push this project to a Git provider and import it into Vercel or Netlify. Use the following Vite build settings:
+**Existing Vercel deployment:** [Open the deployment](https://zerodha-clone-6kfs5o10o-vaishnavialladi05-1141.vercel.app/) *(currently protected by Vercel sign-in; not publicly viewable).*
+
+Redeploy after pushing the latest source and make the deployment public in Vercel to share an accessible live demo. To connect or deploy the project, import the repository into Vercel or Netlify and use the following Vite build settings:
 
 - **Build command:** `npm run build`
 - **Publish/output directory:** `dist`
